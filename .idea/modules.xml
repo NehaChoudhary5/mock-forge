@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/mockForge.iml" filepath="$PROJECT_DIR$/mockForge.iml" />
+      <module fileurl="file://$PROJECT_DIR$/mock-forge.iml" filepath="$PROJECT_DIR$/mock-forge.iml" />
     </modules>
   </component>
 </project>
