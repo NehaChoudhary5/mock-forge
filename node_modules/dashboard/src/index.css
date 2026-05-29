@@ -1,0 +1,82 @@
+button {
+  background: linear-gradient(180deg, #3b82f6, #2563eb);
+  border: 1px solid #1d4ed8;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
+}
+
+/* hover */
+button:hover {
+  background: linear-gradient(180deg, #60a5fa, #3b82f6);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(59, 130, 246, 0.35);
+}
+
+/* active click */
+button:active {
+  transform: translateY(0px);
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.2);
+}
+
+/* focus */
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.35);
+}
+
+/* Blue button */
+.blue-btn {
+  background: linear-gradient(180deg, #3b82f6, #2563eb);
+  border: 1px solid #1d4ed8;
+  color: white;
+}
+
+.blue-btn:hover {
+  background: linear-gradient(180deg, #60a5fa, #3b82f6);
+}
+
+/* Green button */
+.green-btn {
+  background: linear-gradient(180deg, #34d399, #22c55e);
+  border: 1px solid #15803d;
+  color: white;
+}
+
+.green-btn:hover {
+  background: linear-gradient(180deg, #4ade80, #22c55e); /* stays green */
+}
+
+/* Panel heading bar */
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;   /* centers text horizontally */
+  margin: 0;
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  width: 100%;               /* spans full width of panel */
+  background: linear-gradient(90deg, #1d4ed8, #2563eb);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Shared panel style */
+.panel {
+  background: #111827;
+  padding: 12px;
+  border-radius: 10px;   /* ✅ curved outline on all 4 sides */
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+
